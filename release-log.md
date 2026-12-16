@@ -15,6 +15,7 @@ Commit gắn tag v0.1:
 | Task 5: Core Todo Store Hook (`useTodoStore`) | Hook quản lý CRUD, Undo 5s, Top 3 guards & rollover qua ngày mới | `npx.cmd vitest run src/hooks/useTodoStore.test.ts` & `npx.cmd tsc --noEmit` | Đạt (4/4 tests pass) | Không |
 | Task 6: Timestamp-Based Focus Timer Hook (`useFocusTimer`) | Bộ đếm Pomodoro theo `targetEndTimeMs`, khôi phục sau F5 & `document.title` | `npx.cmd vitest run src/hooks/useFocusTimer.test.ts` & `npx.cmd tsc --noEmit` | Đạt (3/3 tests pass) | Không |
 | Task 7: Layout Shell, Header, Sidebar & Weekly Pulse Chart | Giao diện Header tiến độ, Sidebar 5 Smart Views & Biểu đồ 7 ngày | `npx.cmd vitest run src/components/Sidebar.test.tsx` & `npx.cmd tsc --noEmit` | Đạt (1/1 test pass) | Không |
+| Task 8: Focus Timer Banner, Today Top 3 Panel & Task CRUD UI | FocusTimerBanner, TodayFocusPanel, QuickAddForm, TaskList, TaskItem, TaskEditModal | `npx.cmd vitest run src/components/TaskFlow.test.tsx` & `npx.cmd tsc --noEmit` | Đạt (3/3 tests pass) | Không |
 
 ## Tiêu chí nghiệm thu của spec
 
