@@ -12,6 +12,7 @@ Commit gắn tag v0.1:
 | Task 2: Local Date Utilities & Web Audio Sound | Tiện ích ngày địa phương `YYYY-MM-DD` & âm báo Web Audio (`date.ts`, `sound.ts`) | `npx.cmd vitest run src/utils/date.test.ts` & `npx.cmd tsc --noEmit` | Đạt (4/4 tests pass) | Không |
 | Task 3: Pure Task Filtering, Sorting, Top 3 Guards & Statistics | Lọc 5 Smart Views, tìm kiếm, sắp xếp, Top 3 guards & thống kê (`taskFilters.ts`) | `npx.cmd vitest run src/utils/taskFilters.test.ts` & `npx.cmd tsc --noEmit` | Đạt (4/4 tests pass) | Không |
 | Task 4: LocalStorage Persistence & JSON Backup Service | Lưu trữ `localStorage` & Export/Import JSON (`storage.ts`, `backup.ts`) | `npx.cmd vitest run src/services/storage.test.ts src/services/backup.test.ts` & `npx.cmd tsc --noEmit` | Đạt (5/5 tests pass) | Không |
+| Task 5: Core Todo Store Hook (`useTodoStore`) | Hook quản lý CRUD, Undo 5s, Top 3 guards & rollover qua ngày mới | `npx.cmd vitest run src/hooks/useTodoStore.test.ts` & `npx.cmd tsc --noEmit` | Đạt (4/4 tests pass) | Không |
 
 ## Tiêu chí nghiệm thu của spec
 
