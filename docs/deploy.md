@@ -5,7 +5,7 @@
 ---
 
 ## 1. Kiến trúc chạy Production
-- **Build Command:** `npm install && npm run build`
+- **Build Command:** `npm install --include=dev && npm run build`
 - **Start Command:** `npm start` (chạy `node server/index.js`)
 - **Cổng lắng nghe:** Lấy tự động từ biến môi trường `PORT` (mặc định `3000` khi chạy local), host `0.0.0.0`.
 - **Cơ sở dữ liệu SQLite:** Khi khởi động, server tự tạo thư mục `data/` và tệp SQLite (nếu chưa có), tự khởi tạo schema (`tasks`, `focus_logs`, `app_meta`) và nạp **3 công việc + 1 phiên tập trung mẫu** nếu bảng `tasks` đang trống.
@@ -16,8 +16,8 @@
 1. Đẩy mã nguồn (kèm tag `v0.1`) lên GitHub.
 2. Đăng nhập [Render](https://render.com) → chọn **New +** → **Web Service**.
 3. Kết nối repo GitHub của bạn và cấu hình:
-   - **Environment / Runtime:** `Node` (phiên bản Node >= `22.13.0`, đã khai báo trong `package.json`).
-   - **Build Command:** `npm install && npm run build`
+   - **Environment / Runtime:** `Node` (phiên bản Node >= `22.13.0`, đã khai báo trong `package.json`).  
+   - **Build Command:** `npm install --include=dev && npm run build`
    - **Start Command:** `npm start`
    - **Instance Type:** `Free`
 4. **Biến môi trường (Environment Variables — chỉ điền giá trị mẫu, không chứa bí mật):**
