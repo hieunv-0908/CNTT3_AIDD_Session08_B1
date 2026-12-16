@@ -12,3 +12,4 @@ dist/
 *.db-journal
 *.db-wal
 data/
+tsconfig.tsbuildinfo

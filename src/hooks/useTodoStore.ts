@@ -87,6 +87,46 @@ export function useTodoStore() {
 
   const undoTimerRef = useRef<number | null>(null);
   const hasMountedRef = useRef(false);
+  const apiHydratedRef = useRef(false);
+
+  const isTestEnv =
+    (import.meta as { env?: { MODE?: string } }).env?.MODE === 'test';
+
+  useEffect(() => {
+    if (isTestEnv || typeof fetch !== 'function') {
+      apiHydratedRef.current = true;
+      return;
+    }
+
+    let cancelled = false;
+    const shouldHydrateFromServer =
+      initialLoadRef.current?.data.tasks.length === 0 &&
+      initialLoadRef.current?.data.focusLogs.length === 0;
+
+    if (!shouldHydrateFromServer) {
+      apiHydratedRef.current = true;
+      return;
+    }
+
+    fetch('/api/state')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((remote: AppStorageData | null) => {
+        if (cancelled || !remote || !Array.isArray(remote.tasks)) return;
+        if (remote.tasks.length > 0 || remote.focusLogs?.length > 0) {
+          setAppData(applyDayRollover(remote, todayKey));
+        }
+      })
+      .catch(() => {
+        // Offline / pure SPA mode: ignore API errors gracefully.
+      })
+      .finally(() => {
+        apiHydratedRef.current = true;
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [todayKey]);
 
   useEffect(() => {
     if (!hasMountedRef.current) {
@@ -98,6 +138,19 @@ export function useTodoStore() {
     const result = saveAppData(appData);
     if (!result.ok && result.quotaExceeded) {
       setStorageWarning('quota');
+    }
+    if (
+      apiHydratedRef.current &&
+      !isTestEnv &&
+      typeof fetch === 'function'
+    ) {
+      void fetch('/api/state', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(appData),
+      }).catch(() => {
+        // Ignore network sync errors in offline/pure SPA mode.
+      });
     }
   }, [appData]);
 
