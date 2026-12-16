@@ -9,6 +9,7 @@ Commit gắn tag v0.1:
 | Task | Lời giao (tóm tắt) | Bạn kiểm bằng cách | Kết quả | Chỗ agent làm lệch |
 |---|---|---|---|---|
 | Task 1: Project Scaffold, Tooling & Domain Types | Khởi tạo React + TS + Vite + Tailwind + Vitest và `src/types/todo.ts` (commit `94f252b`) | `npx.cmd vitest run src/types/todo.test.ts` & `npx.cmd tsc --noEmit` | Đạt (2/2 tests pass) | Không |
+| Task 2: Local Date Utilities & Web Audio Sound | Tiện ích ngày địa phương `YYYY-MM-DD` & âm báo Web Audio (`date.ts`, `sound.ts`) | `npx.cmd vitest run src/utils/date.test.ts` & `npx.cmd tsc --noEmit` | Đạt (4/4 tests pass) | Không |
 
 ## Tiêu chí nghiệm thu của spec
 
