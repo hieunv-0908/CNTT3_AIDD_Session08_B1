@@ -16,6 +16,7 @@ Commit gắn tag v0.1:
 | Task 6: Timestamp-Based Focus Timer Hook (`useFocusTimer`) | Bộ đếm Pomodoro theo `targetEndTimeMs`, khôi phục sau F5 & `document.title` | `npx.cmd vitest run src/hooks/useFocusTimer.test.ts` & `npx.cmd tsc --noEmit` | Đạt (3/3 tests pass) | Không |
 | Task 7: Layout Shell, Header, Sidebar & Weekly Pulse Chart | Giao diện Header tiến độ, Sidebar 5 Smart Views & Biểu đồ 7 ngày | `npx.cmd vitest run src/components/Sidebar.test.tsx` & `npx.cmd tsc --noEmit` | Đạt (1/1 test pass) | Không |
 | Task 8: Focus Timer Banner, Today Top 3 Panel & Task CRUD UI | FocusTimerBanner, TodayFocusPanel, QuickAddForm, TaskList, TaskItem, TaskEditModal | `npx.cmd vitest run src/components/TaskFlow.test.tsx` & `npx.cmd tsc --noEmit` | Đạt (3/3 tests pass) | Không |
+| Task 9: Modals, Undo Toast & Full App Integration | ConfirmDialog, UndoToast, BackupModal, `App.tsx`, `main.tsx` & test tích hợp | `npx.cmd vitest run`, `npx.cmd tsc --noEmit`, `npm.cmd run build` | Đạt (27/27 tests pass) | Không |
 
 ## Tiêu chí nghiệm thu của spec
 
