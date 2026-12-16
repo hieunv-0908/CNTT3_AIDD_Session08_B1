@@ -3,3 +3,12 @@ dist/
 .superpowers/
 .DS_Store
 *.local
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+data/

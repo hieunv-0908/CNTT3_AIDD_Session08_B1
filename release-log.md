@@ -1,0 +1,21 @@
+# Nhật ký bản 0.1
+
+Link chạy:
+Dịch vụ dùng:
+Commit gắn tag v0.1:
+
+## Từng task trong plan
+
+| Task | Lời giao (tóm tắt) | Bạn kiểm bằng cách | Kết quả | Chỗ agent làm lệch |
+|---|---|---|---|---|
+| Task 1: Project Scaffold, Tooling & Domain Types | Khởi tạo React + TS + Vite + Tailwind + Vitest và `src/types/todo.ts` (commit `94f252b`) | `npx.cmd vitest run src/types/todo.test.ts` & `npx.cmd tsc --noEmit` | Đạt (2/2 tests pass) | Không |
+
+## Tiêu chí nghiệm thu của spec
+
+| Tiêu chí | Ở máy | Trên mạng |
+|---|---|---|
+| | | |
+
+## Cách quay lại bản trước
+
+## Giới hạn người dùng thử cần biết
