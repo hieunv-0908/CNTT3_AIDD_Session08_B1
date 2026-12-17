@@ -2,7 +2,7 @@
 
 Link chạy: *(điền sau khi deploy lên Render)*
 Dịch vụ dùng: Render Web Service (Free tier)
-Commit gắn tag v0.1: `v0.1` (cập nhật sau commit này)
+Commit gắn tag v0.1: `v0.1` (https://github.com/hieunv-0908/CNTT3_AIDD_Session08_B1/releases/tag/v0.1)
 
 ## Từng task trong plan
 
